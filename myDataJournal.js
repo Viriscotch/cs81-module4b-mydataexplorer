@@ -37,3 +37,22 @@ function averageSleep(data) {
   console.log("Average sleep:", avg.toFixed(1), "hrs");
   return avg;
 }
+
+function mostFrequentMood(data) {
+  const moodCounts = {};
+  for (let day of data) {
+    moodCounts[day.mood] = (moodCounts[day.mood] || 0) + 1;
+  }
+
+  let maxMood = null;
+  let maxCount = 0;
+  for (let mood in moodCounts) {
+    if (moodCounts[mood] > maxCount) {
+      maxMood = mood;
+      maxCount = moodCounts[mood];
+    }
+  }
+
+  console.log("Most frequent mood:", `"${maxMood}"`);
+  return maxMood;
+}
