@@ -8,3 +8,12 @@ const weekData = [
   { day: "Saturday", sleepHours: 9, screenTime: 3, mood: "happy", caffeineIntake: 0, focusLevel: 6 },
   { day: "Sunday", sleepHours: 7.5, screenTime: 2, mood: "peaceful", caffeineIntake: 1, focusLevel: 7 }
 ];
+
+/*
+Prediction: 
+Which day had the most screen time? --- Wednesday
+Best focus day? --- Thursday
+Is more caffeine helping? --- No obvious correlation
+*/
+
+
