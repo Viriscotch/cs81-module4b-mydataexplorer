@@ -56,3 +56,37 @@ function mostFrequentMood(data) {
   console.log("Most frequent mood:", `"${maxMood}"`);
   return maxMood;
 }
+
+function correlateCaffeineToFocus(data) {
+  let highCaffeineFocus = 0;
+  let lowCaffeineFocus = 0;
+  let highCount = 0;
+  let lowCount = 0;
+
+  for (let day of data) {
+    if (day.caffeineIntake >= 2) {
+      highCaffeineFocus += day.focusLevel;
+      highCount++;
+    } else {
+      lowCaffeineFocus += day.focusLevel;
+      lowCount++;
+    }
+  }
+
+  const highAvg = highCaffeineFocus / (highCount || 1);
+  const lowAvg = lowCaffeineFocus / (lowCount || 1);
+
+  console.log("Average focus (high caffeine):", highAvg.toFixed(1));
+  console.log("Average focus (low caffeine):", lowAvg.toFixed(1));
+
+  if (highAvg > lowAvg) {
+    console.log("More caffeine → better focus? → Yes!");
+  } else {
+    console.log("More caffeine → better focus? → Nope!");
+  }
+}
+
+findHighestScreenTime(weekData);
+averageSleep(weekData);
+mostFrequentMood(weekData);
+correlateCaffeineToFocus(weekData);
