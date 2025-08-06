@@ -27,3 +27,13 @@ function findHighestScreenTime(data) {
   console.log("Most screen time:", maxDay.day, `(${maxDay.screenTime} hrs)`);
   return maxDay;
 }
+
+function averageSleep(data) {
+  let total = 0;
+  for (let day of data) {
+    total += day.sleepHours;
+  }
+  const avg = total / data.length;
+  console.log("Average sleep:", avg.toFixed(1), "hrs");
+  return avg;
+}
