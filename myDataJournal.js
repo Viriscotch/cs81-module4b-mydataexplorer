@@ -17,3 +17,13 @@ Is more caffeine helping? --- No obvious correlation
 */
 
 
+function findHighestScreenTime(data) {
+  let maxDay = data[0];
+  for (let day of data) {
+    if (day.screenTime > maxDay.screenTime) {
+      maxDay = day;
+    }
+  }
+  console.log("Most screen time:", maxDay.day, `(${maxDay.screenTime} hrs)`);
+  return maxDay;
+}
