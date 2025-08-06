@@ -1,0 +1,10 @@
+// My weekdata 
+const weekData = [
+  { day: "Monday", sleepHours: 6.5, screenTime: 5, mood: "tired", caffeineIntake: 2, focusLevel: 5 },
+  { day: "Tuesday", sleepHours: 7, screenTime: 6, mood: "focused", caffeineIntake: 1, focusLevel: 8 },
+  { day: "Wednesday", sleepHours: 5.5, screenTime: 8, mood: "distracted", caffeineIntake: 3, focusLevel: 4 },
+  { day: "Thursday", sleepHours: 6, screenTime: 7, mood: "productive", caffeineIntake: 2, focusLevel: 9 },
+  { day: "Friday", sleepHours: 8, screenTime: 4, mood: "relaxed", caffeineIntake: 0, focusLevel: 7 },
+  { day: "Saturday", sleepHours: 9, screenTime: 3, mood: "happy", caffeineIntake: 0, focusLevel: 6 },
+  { day: "Sunday", sleepHours: 7.5, screenTime: 2, mood: "peaceful", caffeineIntake: 1, focusLevel: 7 }
+];
